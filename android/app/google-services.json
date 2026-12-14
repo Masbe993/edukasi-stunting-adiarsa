@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "693858553124",
+    "project_id": "stunting-app-6151d",
+    "storage_bucket": "stunting-app-6151d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:693858553124:android:b2a479391710c7ae18f7b1",
+        "android_client_info": {
+          "package_name": "com.example.stunting_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDd7iVH0cu4O-MEsDbOWwiyf1ZKPbkYD2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

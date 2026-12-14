@@ -1,0 +1,31 @@
+name: stunting_app
+description: Aplikasi Edukasi Pencegahan Stunting
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '^3.11.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^4.7.0
+  firebase_auth: ^6.4.0
+  cloud_firestore: ^6.3.0
+  firebase_messaging: ^16.2.0
+  provider: ^6.1.1
+  onesignal_flutter: ^5.2.9
+  intl: ^0.20.2
+  url_launcher: ^6.2.6    # ← turunkan versi ini
+  fl_chart: ^1.2.0
+  http: ^1.1.0 
+  youtube_player_flutter: ^9.1.3  # ganti dari ^8.1.2
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,7 @@
+{
+    "java.compile.nullAnalysis.mode": "disabled",
+    "java.project.sourcePaths": [
+        "lib/assets"
+    ],
+    "git.ignoreLimitWarning": true
+}
